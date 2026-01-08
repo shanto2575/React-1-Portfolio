@@ -1,4 +1,5 @@
 import React from 'react'
+import shant from '../assets/shant.png'
 
 const Home = () => {
     return (
@@ -20,7 +21,7 @@ const Home = () => {
                     </div>
                 </div>
             </nav>
-            <section className="max-w-10/12 mx-auto px-6 lg:px-12 flex  lg:flex-row items-center bg-amber-100 mt-5 lg:mt-26 rounded-2xl shadow-3xl hover:shadow-4xl inset-shadow-md sm:flex-col-reverse flex-col-reverse">
+            <section className="h-3/4 max-w-10/12 mx-auto px-6 lg:px-12 flex  lg:flex-row items-center bg-amber-100 mt-5 lg:mt-26 rounded-2xl shadow-3xl hover:shadow-4xl inset-shadow-md sm:flex-col-reverse flex-col-reverse">
 
                 <div className="w-full lg:w-1/2 mt-16 lg:mt-32 space-y-6">
                     <h2 className="text-3xl">Hi, I am</h2>
@@ -51,7 +52,7 @@ const Home = () => {
                     <div className="absolute w-[270px] h-[270px] rounded-full bg-orange-400"></div>
 
                     <img
-                        src="/shant.png"
+                        src={shant}
                         alt="Shanto"
                         className="relative z-10 w-[260px] lg:w-[320px] object-cover"
                     />
